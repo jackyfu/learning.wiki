@@ -1,5 +1,6 @@
 # Install
-###### 1. Get Nodejs and install [download Nodejs](nodejs.org) (关于安装目录：比如E://env/nodejs)  
+###### 1. Get Nodejs and install [download Nodejs](http://nodejs.org) (关于安装目录：比如E://env/nodejs)  
+
     1).使用npm 管理Nodejs的包，npm（node package manager）nodejs的包管理器，用于node插件管理（包括安装、卸载、管理依赖等）;
     2).常用参数：
         -g: 全局安装   -- 将会安装在C:\Users\Administrator\AppData\Roaming\npm，并且写入系统环境变量；  
