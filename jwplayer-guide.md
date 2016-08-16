@@ -1,6 +1,6 @@
 ## Login https://dashboard.jwplayer.com  username:fuqiwei@youxiduo.com passpword:Idonnottellyou.
 
-## Set refererence  
+## Set refererence  https://developer.jwplayer.com/jw-player/docs/developer-guide/customization/configuration-reference/#setup
 
 `<link href="/static/share/jwplayer/skins/five.css" rel="stylesheet" type="text/css">`
 `<script src="http://cdn.bootcss.com/jquery/1.9.1/jquery.min.js"></script>`
