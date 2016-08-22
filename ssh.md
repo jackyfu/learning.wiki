@@ -1,0 +1,37 @@
+##### 通过 密钥key 无密码链接远端服务器 ：ssh root@110.112.119.120 -i secret.key
+> secret.key 内容
+
+`
+
+	-----BEGIN RSA PRIVATE KEY-----
+	Proc-Type: 4,ENCRYPTED
+	DEK-Info: DES-EDE3-CBC,E0DE539275F6D3D5
+
+	MDx+FCpCH3fXx41LxV+mHnepzWTeNPtJc8JNNjBLopedl4+YQnIueqWns7LbL8zT
+	JKniumkHEiIr/2Ntvoe9/AN0Ln4ZfiJuQiY5eit9sLoOfMBGKQbbj/5aSfDGEwOn
+	ZLf24Tj9gFkQB85eOTG7UITvY09miQsYzikDBZKmjx53vhi7m8i3q910OFady8FZ
+	wfYRxaY8YNSQ3MtzGEnRABky+C4+14luq5gJNSa+iCmCw3PseCBXqQmhK+hEgNLe
+	JMDdcLUZyG/D+9EfZT3i4R2i3zbvNPt2kiuO3X8noWFNDl6WfLSoeVIT97YcVt5y
+	961Lv6KAhWuBZqiPZFBuz4pBJBP+/V8XoQwun8U9YlP4i8ZmoH8KhPBNnZKOzYdT
+	C//vpQkqD6zkulNdSiLIAkK4OZmyFODZMWhvor8Df2JTxTlNqFCsvtUrEQxhNBIP
+	sL43Jz7gXpIwA/b9Hm+GlQE+e5LHU317kO8MZa6dflx35QeCATpc59lMiFuKmmXy
+	BH/N7wxtcyXRuAUKdrnLAHhG9cdE7EHYtvlqpbUcbaHbQgzbcWb4hq1WOljP/UKj
+	m9exzG7aZqfJijAW/LaxzH4LpxkXe8urLlQWnZoFhYuMida7OmjxzpWTLuTt5MtZ
+	Z2uVmxfsc4PJSa8rC8liyrQP7GoQHTEOvi2WzebFsf3+stKg+EnXri9+py6qVrH3
+	I2rDUWsUyRiRGBFE7b29/u39YKtURVLWYPHhX+aKoZqeSwUdpL3sK5lCLC0eP4aL
+	+4BXh+C//qJfpD+zoYXbEqw9I9GC5o5nfgHIt7bkKidfse07fI/NG4zYy/jhO/Kx
+	ck4L5xBsusU6QdBHx3Cojyqc/PaoXDWxVkwbEr4PKIMOxeJRXVje/QoyHzxCMAkY
+	I2r8rhtM9Udqi5LjnOF0IARbYU8kdRS7vfPICbaeH+KFTaWfzU/TT0frZBptzUUU
+	5qGFgrsZXNkhZVevAc7TzcF+sgiJ08MeUFvDlmzaQX6E4MVbuFmapwICgkaRCrTQ
+	gu/lxdhe9VVYQqKDgX/i/ZpCU+tBrKEpTTvjLZzssqArp0uUnxjz9AaEqt9Dsynd
+	hnEi4teYIwI9vsjNPAgjSXP9Y0wRbfheA3jMkCcAnVwY5cksJtR1f3RzFh6nlbKc
+	6nceImsmDCvy8mXE+EG9Z9zDPq8Ddlw8QXGgZqH6GT07k66hx/YY4QcYZbyIpalN
+	zXltsq3iT/7yU2R0T3J1oD1xsj44TsVvZpY5exzS/FelG5+iTyXfodTyZxOx30vg
+	XozkoT5FZMud27OWuGeefWV1NRGLuSWdvwAjidJ531jXl7Lq1vzVrAdYvUQaqs4s
+	l1oAJixayOr0SobBVbih9TC59L++OKaQI4LIuLtjlXnwusbd14DBU2pFWJiz/9xH
+	LF84lm45/MSgM9ZbNWcO/YIOGpSGdIdTWbzbL9FQLcUenPIUJ7dtSS7MQFoteTL+
+	paDgyLgkbMH7ji8IdVM/jmHt34viO84vkSDNzBrI5maqUxG9C8TnVnCLulw9baqf
+	MpsA8J6O8Y+Pwe1Vk78EbaNHgGMMlseo5zKo+KYHDy6Ou0DH+IeQww==
+	-----END RSA PRIVATE KEY-----
+`
+
